@@ -1,1 +1,3 @@
 ﻿Izvor,URL,Uzastopnih grešaka,Poruka
+Novi Grad (vijesti),"news:""Opština Novi Grad"" javni poziv",1,429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Op%C5%A1tina+Novi+Grad%22+javni+poziv+when:14d&hl=en-US&gl=US&ceid=US:en
+Petrovo (vijesti),"news:""Opština Petrovo"" javni poziv",1,429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Op%C5%A1tina+Petrovo%22+javni+poziv+when%3A14d&hl=bs&gl=BA&ceid=BA%3Abs
