@@ -1,1 +1,4 @@
 ﻿Izvor,URL,Uzastopnih grešaka,Poruka
+Jajce (vijesti),"news:""Općina Jajce"" javni poziv",1,429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Op%C4%87ina+Jajce%22+javni+poziv+when%3A14d&hl=bs&gl=BA&ceid=BA%3Abs
+Kotor Varoš (vijesti),"news:""Opština Kotor Varoš"" javni poziv",1,429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Op%C5%A1tina+Kotor+Varo%C5%A1%22+javni+poziv+when%3A14d&hl=bs&gl=BA&ceid=BA%3Abs
+Kupres (RS) (vijesti),"news:""Opština Kupres (RS)"" javni poziv",1,429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Op%C5%A1tina+Kupres+(RS)%22+javni+poziv+when:14d&hl=en-US&gl=US&ceid=US:en
